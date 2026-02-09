@@ -10,46 +10,46 @@ const Hero = () => {
   const words = [
     {
       text: "Hi",
-      className: " !text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
     {
       text: "I'm",
-      className: " !text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
 
     {
       text: "Umershan",
-      className: "text-blue-500 dark:text-blue-500  !text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl text-blue-500 dark:text-blue-500 tracking-tight",
     },
     {
       text: "PK",
-      className: "text-blue-500 dark:text-blue-500  !text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl text-blue-500 dark:text-blue-500 tracking-tight",
     },
     
     {
       text: ", a",
-      className: " !text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
     {
       text: "Software",
-      className: "!text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
     
     {
       text: "Developer",
-      className: "!text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
     {
       text: "based",
-      className: "!text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
     {
       text: "in",
-      className: "!text-2xl tracking-tight",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
     {
       text: "India.",
-      className: "tracking-tight !text-2xl",
+      className: "text-lg sm:!text-xl md:!text-2xl tracking-tight",
     },
   ];
   const transition = { type: "spring", duration: 3 };

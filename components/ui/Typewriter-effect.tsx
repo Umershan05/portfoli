@@ -119,7 +119,7 @@ export const TypewriterEffectSmooth = ({
   });
   const renderWords = () => {
     return (
-      <div>
+      <div className="flex flex-row flex-wrap items-center justify-center md:justify-start gap-0">
         {wordsArray.map((word, idx) => {
           return (
             <div key={`word-${idx}`} className="inline-block">
@@ -140,48 +140,48 @@ export const TypewriterEffectSmooth = ({
   };
 
   return (
-    <div className={cn("flex space-x-1 my-6", className)}>
-      <motion.div
-        className="overflow-hidden pb-2"
-        initial={{
-          width: "0%",
-        }}
-        whileInView={{
-          width: "fit-content",
-        }}
-        transition={{
-          duration: 2,
-          ease: "linear",
-          delay: 1,
-        }}
-      >
-        <div
-          className="text-xs sm:text-base md:text-xl lg:text:3xl xl:text-5xl font-bold"
-          style={{
-            whiteSpace: "nowrap",
+    <div className={cn("flex flex-row items-center my-6 px-4 md:px-0 overflow-hidden w-full", className)}>
+      <div className="overflow-hidden w-full relative">
+        <motion.div
+          className="flex items-center"
+          initial={{
+            x: "-100%",
+          }}
+          animate={{
+            x: ["-100%", "0%", "100%"],
+          }}
+          transition={{
+            duration: 10,
+            ease: "linear",
+            times: [0, 0.3, 1],
+            repeat: Infinity,
+            repeatDelay: 0,
           }}
         >
-          {renderWords()}{" "}
-        </div>{" "}
-      </motion.div>
-      <motion.span
-        initial={{
-          opacity: 0,
-        }}
-        animate={{
-          opacity: 1,
-        }}
-        transition={{
-          duration: 1,
-
-          repeat: Infinity,
-          repeatType: "reverse",
-        }}
-        className={cn(
-          "block rounded-sm w-[4px]  h-4 sm:h-6 xl:h-12 bg-blue-500",
-          cursorClassName
-        )}
-      ></motion.span>
+          <div
+            className="text-xs sm:text-base md:text-xl lg:text:3xl xl:text-5xl font-bold whitespace-nowrap flex items-center"
+          >
+            {renderWords()}
+            <motion.span
+              initial={{
+                opacity: 0,
+              }}
+              animate={{
+                opacity: 1,
+              }}
+              transition={{
+                duration: 1,
+                repeat: Infinity,
+                repeatType: "reverse",
+              }}
+              className={cn(
+                "inline-block rounded-sm w-[4px] h-4 sm:h-6 xl:h-12 bg-blue-500 ml-1",
+                cursorClassName
+              )}
+            ></motion.span>
+          </div>
+        </motion.div>
+      </div>
     </div>
   );
 };
